@@ -3,139 +3,259 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171916">
-  <meta name="description" content="現役ゲームプログラマ kaichan1224 が制作したゲームの紹介ページです。">
-  <meta property="og:title" content="kaichan1224 — ゲームプログラマ">
-  <meta property="og:description" content="Unityで制作したゲームをまとめています。">
+  <meta name="theme-color" content="#23255A">
+  <meta name="description" content="ゲームプログラマ kaichan1224 のポートフォリオ。Unity のゲーム、Kaichan Studio の iOS アプリ、ゲーム AI の OSS「GameMind」を紹介しています。">
+  <meta property="og:title" content="kaichan1224 — Game Programmer / Kaichan Studio">
+  <meta property="og:description" content="Unity のゲーム、iOS アプリ、ゲーム AI の OSS をまとめたポートフォリオ。">
   <meta property="og:type" content="website">
-  <title>kaichan1224 — ゲームプログラマ</title>
-  <link rel="stylesheet" href="styles.css?v=8ce5229">
+  <meta property="og:url" content="https://kaichan1224.github.io/">
+  <title>kaichan1224 — Game Programmer / Kaichan Studio</title>
+  <link rel="icon" href="support/assets/favicon.png">
+  <link rel="apple-touch-icon" href="support/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
-  <div class="site-shell" id="top">
-    <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="ページ上部へ">KAI <span aria-hidden="true">◆</span> GAME WORKS</a>
-      <nav class="main-nav" aria-label="メインナビゲーション">
-        <a href="#games">ゲーム</a>
-        <a href="#about">プロフィール</a>
-        <a href="#links">リンク</a>
-      </nav>
-    </header>
+  <a class="skip" href="#main">本文へ移動</a>
 
-    <section class="hero" aria-labelledby="page-title">
-      <div class="hero-copy">
-        <p class="eyebrow">GAME PROGRAMMER · UNITY</p>
-        <h1 id="page-title">Kai’s ポートフォリオ</h1>
-        <p class="hero-intro">Unityで制作したゲームをまとめています。気になる作品は、画像か「ゲームを遊ぶ」からご覧ください。</p>
-        <nav class="social-links" id="links" aria-label="プロフィールリンク">
-          <a href="https://unityroom.com/users/mle3t1ga6ows0qfpxbh7" target="_blank" rel="noopener noreferrer">Unityroom <span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/kaichan1224" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-          <a href="https://atcoder.jp/users/kosakana1224" target="_blank" rel="noopener noreferrer">AtCoder <span aria-hidden="true">↗</span></a>
-          <a href="https://qiita.com/kosakana1224" target="_blank" rel="noopener noreferrer">Qiita <span aria-hidden="true">↗</span></a>
-        </nav>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="ページ上部へ">
+        <svg class="mark" viewBox="0 0 7 7" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M0 0h2v7h-2zM5 0h2v1h-2zM4 1h2v1h-2zM3 2h2v1h-2zM2 3h1v1h-1zM3 4h2v1h-2zM4 5h2v1h-2zM5 6h2v1h-2z"/><path class="mark-dot" d="M3 3h1v1h-1z"/></svg>
+        <span>kaichan1224</span>
+      </a>
+      <nav class="nav" aria-label="メインナビゲーション">
+        <a href="#apps">Apps</a>
+        <a href="#oss">OSS</a>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="title">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">GAME PROGRAMMER · UNITY · iOS</p>
+          <h1 id="title">ゲームを作って、<br>遊べる形で届ける。</h1>
+          <p class="lead">現役ゲームプログラマ <b>kaichan1224</b> です。Unity でゲームを作りながら、個人レーベル <b>Kaichan Studio</b> で iPhone アプリを開発し、ゲーム AI の OSS <b>GameMind</b> を公開しています。</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#games">ゲームを遊ぶ</a>
+            <a class="btn btn-ghost" href="https://github.com/kaichan1224" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+        <dl class="stats">
+          <div><dt>unityroom 公開作品</dt><dd>12</dd></div>
+          <div><dt>リリース予定の iOS アプリ</dt><dd>4</dd></div>
+          <div><dt>OSS</dt><dd>GameMind</dd></div>
+          <div><dt>AtCoder 最高レート</dt><dd class="green">840</dd></div>
+        </dl>
       </div>
-      <div class="city-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="ground" aria-hidden="true"></div>
     </section>
 
-    <main class="main-layout">
-      <section class="work-section" id="games" aria-labelledby="games-title">
-        <div class="section-heading">
+    <section class="section" id="apps" aria-labelledby="apps-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">01 · KAICHAN STUDIO</p>
+          <h2 id="apps-title">リリース予定の iOS アプリ</h2>
+          <p>個人レーベル Kaichan Studio で、App Store 公開に向けて準備中です。各アプリのよくある質問・プライバシーポリシー・利用規約は <a href="support/">サポートサイト</a> にあります。</p>
+        </header>
+        <ul class="apps">
+          <li class="app">
+            <img src="support/hackOn/icon.png" alt="" width="88" height="88">
+            <div>
+              <h3>HACK ON! KAWARU</h3>
+              <p>触れた機械を書き換える、ドット絵ステルスアクション。課金・広告なし。</p>
+              <p class="meta"><span class="tag">Game</span><span class="soon">Coming soon</span><a href="support/hackOn/">サポート →</a></p>
+            </div>
+          </li>
+          <li class="app">
+            <img src="support/umareGacha/icon.png" alt="" width="88" height="88">
+            <div>
+              <h3>ウマレガチャ</h3>
+              <p>ガチャで生まれ、人生を選ぶカードゲーム。日本語・英語に対応。</p>
+              <p class="meta"><span class="tag">Game</span><span class="soon">Coming soon</span><a href="support/umareGacha/">サポート →</a></p>
+            </div>
+          </li>
+          <li class="app">
+            <img src="support/dopagakiTennis/icon.png" alt="" width="88" height="88">
+            <div>
+              <h3>ドパガキテニス</h3>
+              <p>タイミングで打ち返す iPhone 向けテニスゲーム。勝ち進むと裏ステージも。</p>
+              <p class="meta"><span class="tag">Game</span><span class="soon">Coming soon</span><a href="support/dopagakiTennis/">サポート →</a></p>
+            </div>
+          </li>
+          <li class="app">
+            <img src="support/shizukacamera/icon.png" alt="" width="88" height="88">
+            <div>
+              <h3>しずかカメラ</h3>
+              <p>シャッター音を抑えた、シンプルな写真カメラ。</p>
+              <p class="meta"><span class="tag">Utility</span><span class="soon">Coming soon</span><a href="support/shizukacamera/">サポート →</a></p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="oss" aria-labelledby="oss-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">02 · OPEN SOURCE</p>
+          <h2 id="oss-title">GameMind</h2>
+          <p>ルールを書けば、強くて理由を説明できる AI が手に入る。Unity と .NET のための pure C# ゲーム AI 基盤です。</p>
+        </header>
+        <div class="oss">
+          <figure class="oss-shot">
+            <img src="https://raw.githubusercontent.com/kaichan1224/GameMind/main/docs/assets/gomoku-hint.png" alt="GameMind の五目並べサンプル。AI のヒントと、その手を選んだ理由がパネルに表示されている" loading="lazy">
+            <figcaption>五目並べサンプル（Unity WebGL）。緑の円がヒントで、右のパネルが選んだ理由を説明します。</figcaption>
+          </figure>
+          <div class="oss-body">
+            <ul class="features">
+              <li><b>探索</b>MCTS (PUCT)・Gumbel AlphaZero・MCTS-Solver。WebGL 向けにフレーム分割して考えます。</li>
+              <li><b>不確実性</b>サイコロ、隠れ情報 (ISMCTS)、同時手番、MCCFR に対応。</li>
+              <li><b>学習</b>AlphaZero 方式の自己対戦学習。学習済みモデルを Editor・IL2CPP・WebGL でそのまま推論。</li>
+              <li><b>説明</b>「なぜその手か」を日本語・英語の文章と数値で返します。</li>
+            </ul>
+            <p class="chips"><span>C#</span><span>Unity 2021.3+</span><span>netstandard2.1</span><span>MIT</span><span>v0.1.0</span></p>
+            <div class="cta">
+              <a class="btn btn-primary" href="https://github.com/kaichan1224/GameMind" target="_blank" rel="noopener">GitHub で見る ↗</a>
+              <a class="btn btn-ghost" href="https://github.com/kaichan1224/GameMind/blob/main/README.ja.md" target="_blank" rel="noopener">日本語 README ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="games" aria-labelledby="games-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">03 · GAMES</p>
           <h2 id="games-title">制作したゲーム</h2>
-          <span>GAMES / 04</span>
-        </div>
+          <p>ほとんどの作品はブラウザ（unityroom）でそのまま遊べます。</p>
+        </header>
 
-        <div class="game-grid">
-          <article class="game-card">
-            <a class="cover cover-pair" href="https://github.com/kaichan1224/garimuki" target="_blank" rel="noopener noreferrer" aria-label="GARIMUKIのリポジトリを見る">
-              <img src="assets/images/garimuki-3.jpg" alt="GARIMUKIのキャラクター選択画面">
-              <img src="assets/images/garimuki-2.jpg" alt="GARIMUKIの位置情報マップ画面">
+        <div class="featured">
+          <article class="feature">
+            <a class="feature-media duo" href="https://github.com/kaichan1224/garimuki" target="_blank" rel="noopener">
+              <img src="assets/images/garimuki-3.jpg" alt="GARIMUKI のキャラクター画面" loading="lazy">
+              <img src="assets/images/garimuki-2.jpg" alt="GARIMUKI の位置情報マップ画面" loading="lazy">
             </a>
-            <div class="card-body">
-              <p class="category">位置情報 · 共同制作</p>
+            <div class="feature-body">
+              <p class="tags"><span class="tag">位置情報</span><span class="tag">チーム制作</span></p>
               <h3>GARIMUKI</h3>
-              <p class="description">歩いた道が地図に残り、移動距離でキャラクターが成長するゲーム。動物をタップして仲間にできます。</p>
-              <div class="card-actions">
-                <a class="button button-primary" href="https://github.com/kaichan1224/garimuki" target="_blank" rel="noopener noreferrer">制作内容を見る <span aria-hidden="true">↗</span></a>
-              </div>
+              <p>歩いた道が地図に残り、移動距離でキャラクターが成長するスマホゲーム。動物をタップして仲間にできます。</p>
+              <p class="links"><a href="https://github.com/kaichan1224/garimuki" target="_blank" rel="noopener">制作内容 ↗</a><a href="https://github.com/kaichan1224/tame_master" target="_blank" rel="noopener">Tame Master ↗</a></p>
             </div>
           </article>
-
-          <article class="game-card">
-            <a class="cover cover-square" href="https://unityroom.com/games/human_or_skelton" target="_blank" rel="noopener noreferrer" aria-label="Human or Skeletonを遊ぶ">
-              <img class="pixel-art" src="assets/images/human-or-skeleton.png" alt="Human or Skeletonに登場するドット絵の骸骨">
+          <article class="feature">
+            <a class="feature-media pixel" href="https://unityroom.com/games/hackon" target="_blank" rel="noopener">
+              <img src="https://os-worker.unityroom.com/unityroom_production/icon/82453/icon_20240329_130342.gif?h=1711685022" alt="HACK ON! のゲーム画面" loading="lazy">
             </a>
-            <div class="card-body">
-              <p class="category">カジュアル · Unity</p>
-              <h3>Human or Skeleton</h3>
-              <p class="description">人間に紛れた骸骨を見分けて、部隊全員の帰還を目指します。</p>
-              <div class="card-actions">
-                <a class="button button-primary" href="https://unityroom.com/games/human_or_skelton" target="_blank" rel="noopener noreferrer">ゲームを遊ぶ <span aria-hidden="true">↗</span></a>
-                <a class="button button-secondary" href="https://github.com/kaichan1224/human_or_skelton" target="_blank" rel="noopener noreferrer">ソースコード</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="game-card">
-            <a class="cover cover-square" href="https://unityroom.com/games/eacape_zombie_kaichan" target="_blank" rel="noopener noreferrer" aria-label="Escape Zombie's Cityを遊ぶ">
-              <img src="assets/images/escape-zombie.png" alt="Escape Zombie's Cityに登場するゾンビ">
-            </a>
-            <div class="card-body">
-              <p class="category">アクション · Unity</p>
-              <h3>Escape Zombie's City</h3>
-              <p class="description">街でゾンビから逃げながら、制限時間のあいだ生き残るゲームです。</p>
-              <div class="card-actions">
-                <a class="button button-primary" href="https://unityroom.com/games/eacape_zombie_kaichan" target="_blank" rel="noopener noreferrer">ゲームを遊ぶ <span aria-hidden="true">↗</span></a>
-                <a class="button button-secondary" href="https://github.com/kaichan1224/escape-zombie-s-city" target="_blank" rel="noopener noreferrer">ソースコード</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="game-card">
-            <a class="cover cover-square" href="https://unityroom.com/games/kaichan_earthsaver" target="_blank" rel="noopener noreferrer" aria-label="Earth Saverを遊ぶ">
-              <img src="assets/images/earth-saver.jpg" alt="Earth Saverのタイトル画面">
-            </a>
-            <div class="card-body">
-              <p class="category">unity1week · 1ボタン</p>
-              <h3>Earth Saver</h3>
-              <p class="description">敵から地球を守る、ワンボタンのサバイバルアクション。</p>
-              <div class="card-actions">
-                <a class="button button-primary" href="https://unityroom.com/games/kaichan_earthsaver" target="_blank" rel="noopener noreferrer">ゲームを遊ぶ <span aria-hidden="true">↗</span></a>
-                <a class="button button-secondary" href="https://github.com/kaichan1224/earth_saver" target="_blank" rel="noopener noreferrer">ソースコード</a>
-              </div>
+            <div class="feature-body">
+              <p class="tags"><span class="tag">unity1week「かわる」</span><span class="tag">2D アドベンチャー</span></p>
+              <h3>HACK ON!</h3>
+              <p>ハックモードを切り替えてギミックを攻略する高難易度アドベンチャー（全 8 ステージ）。iOS 版「HACK ON! KAWARU」の原点です。</p>
+              <p class="links"><a href="https://unityroom.com/games/hackon" target="_blank" rel="noopener">ゲームを遊ぶ ↗</a><a href="https://github.com/kaichan1224/kawaru_code" target="_blank" rel="noopener">ソースコード ↗</a></p>
             </div>
           </article>
         </div>
-      </section>
 
-      <aside class="sidebar">
-        <section class="sidebar-card" id="about" aria-labelledby="about-title">
-          <h2 id="about-title">プロフィール</h2>
-          <div class="profile-summary">
-            <span class="avatar" aria-hidden="true">K</span>
-            <div><strong>kaichan1224</strong><span>現役ゲームプログラマ</span></div>
-          </div>
-          <p>Unityでゲームを制作しています。公開中の作品はUnityroomから遊べます。</p>
-          <div class="sidebar-links">
-            <a href="https://github.com/kaichan1224" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-            <a href="https://unityroom.com/users/mle3t1ga6ows0qfpxbh7" target="_blank" rel="noopener noreferrer">Unityroom <span aria-hidden="true">↗</span></a>
-          </div>
-        </section>
+        <div class="filters" role="group" aria-label="ジャンルで絞り込む">
+          <button type="button" class="on" data-f="all" aria-pressed="true">すべて</button>
+          <button type="button" data-f="action" aria-pressed="false">アクション</button>
+          <button type="button" data-f="ai" aria-pressed="false">AI 対戦</button>
+          <button type="button" data-f="jam" aria-pressed="false">unity1week</button>
+          <button type="button" data-f="casual" aria-pressed="false">カジュアル</button>
+        </div>
 
-        <section class="sidebar-card" aria-labelledby="category-title">
-          <h2 id="category-title">ジャンル</h2>
-          <div class="tag-list"><a href="#games">Unity</a><a href="#games">アクション</a><a href="#games">カジュアル</a><a href="#games">ゲームジャム</a></div>
-        </section>
+        <ul class="games" id="game-list">
+          <li data-tags="action"><a href="https://unityroom.com/games/guard_arrow" target="_blank" rel="noopener"><img src="https://os-worker.unityroom.com/unityroom_production/icon/283168/icon_20260405_162553.gif?h=1775373953" alt="" loading="lazy"><span class="y">2026</span><b>Guard Arrow</b><small>矢印から身を守るレトロ風 2D</small></a></li>
+          <li data-tags="action"><a href="https://unityroom.com/games/one_for_all" target="_blank" rel="noopener"><img src="https://os-worker.unityroom.com/unityroom_production/icon/275473/icon_20260319_081743.png?h=1773875863" alt="" loading="lazy"><span class="y">2026</span><b>とある3人の冒険</b><small>3 人で進むアドベンチャー</small></a></li>
+          <li data-tags="casual"><a href="https://unityroom.com/games/photo_dash" target="_blank" rel="noopener"><img src="https://os-worker.unityroom.com/unityroom_production/icon/132888/icon_20250116_163646.png?h=1737013006" alt="" loading="lazy"><span class="y">2025</span><b>フォトダッシュ！</b><small>好きな写真で走るランゲーム</small></a></li>
+          <li data-tags="action jam"><a href="https://unityroom.com/games/hikaritokage2" target="_blank" rel="noopener"><img src="https://os-worker.unityroom.com/unityroom_production/icon/127592/icon_20241230_233230.png?h=1735569150" alt="" loading="lazy"><span class="y">2024</span><b>光と影</b><small>ライトで照らして進む 2D アクション</small></a></li>
+          <li data-tags="ai"><a href="https://unityroom.com/games/ultimate_3row" target="_blank" rel="noopener"><img src="https://os-worker.unityroom.com/unityroom_production/icon/105285/icon_20240905_111805.png?h=1725502685" alt="" loading="lazy"><span class="y">2024</span><b>アルティメット３目並べ</b><small>大中小の石で 4 人対戦・AI 2 種</small></a></li>
+          <li data-tags="ai"><a href="https://unityroom.com/games/spinconnect4" target="_blank" rel="noopener"><img src="https://os-worker.unityroom.com/unityroom_production/icon/80641/icon_20240312_172044.gif?h=1710231644" alt="" loading="lazy"><span class="y">2024</span><b>Spin Connect4</b><small>回転する四目並べ・AI 3 段階</small></a></li>
+          <li data-tags="action jam"><a href="https://unityroom.com/games/bousyokustop" target="_blank" rel="noopener"><img src="https://os-worker.unityroom.com/unityroom_production/icon/71955/icon_20240103_211417.png?h=1704284057" alt="" loading="lazy"><span class="y">2024</span><b>暴食ストッパー</b><small>飛んでくる食べ物を避け続ける</small></a></li>
+          <li data-tags="casual"><a href="https://unityroom.com/games/indie-surviver" target="_blank" rel="noopener"><img src="https://os-worker.unityroom.com/unityroom_production/icon/71803/icon_20240102_120433.png?h=1704164673" alt="" loading="lazy"><span class="y">2024</span><b>インディーサバイバー</b><small>2 択でゲーム会社を経営</small></a></li>
+          <li data-tags="action jam"><a href="https://unityroom.com/games/kaichan_earthsaver" target="_blank" rel="noopener"><img src="assets/images/earth-saver.jpg" alt="" loading="lazy"><span class="y">2023</span><b>EARTH SAVER</b><small>ワンボタンで地球を守る</small></a></li>
+          <li data-tags="casual"><a href="https://unityroom.com/games/human_or_skelton" target="_blank" rel="noopener"><img class="px" src="assets/images/human-or-skeleton.png" alt="" loading="lazy"><span class="y">2023</span><b>Human or Skeleton</b><small>人間に紛れた骸骨を見分ける</small></a></li>
+          <li data-tags="action"><a href="https://unityroom.com/games/eacape_zombie_kaichan" target="_blank" rel="noopener"><img src="assets/images/escape-zombie.png" alt="" loading="lazy"><span class="y">2023</span><b>Escape Zombie's City</b><small>ゾンビから制限時間逃げ切る</small></a></li>
+        </ul>
+        <p class="more"><a href="https://unityroom.com/users/mle3t1ga6ows0qfpxbh7" target="_blank" rel="noopener">unityroom ですべての作品を見る ↗</a></p>
+      </div>
+    </section>
 
-        <!-- 将来の広告枠。広告サービスを導入する場合は公開前に規約とプライバシー表示を確認してください。 -->
-        <aside class="ad-placeholder" aria-label="広告掲載予定スペース">
-          <span class="ad-label">AD</span>
-          <strong>広告掲載スペース</strong>
-          <p>サイト公開時に広告を設定できるよう、欄を確保しています。</p>
-        </aside>
-      </aside>
-    </main>
+    <section class="section section-alt" id="about" aria-labelledby="about-title">
+      <div class="wrap about">
+        <div>
+          <header class="section-head">
+            <p class="kicker">04 · ABOUT</p>
+            <h2 id="about-title">プロフィール</h2>
+          </header>
+          <p>現役のゲームプログラマです。Unity と C# を中心にゲームを作っています。unity1week などのゲームジャムに参加しつつ、最近は SwiftUI のネイティブアプリや、ゲーム AI（MCTS・自己対戦学習）の開発にも取り組んでいます。</p>
+          <p class="chips"><span>Unity</span><span>C#</span><span>.NET</span><span>Swift / SwiftUI</span><span>iOS</span><span>Python</span><span>WebGL</span></p>
+        </div>
+        <div class="cards">
+          <a class="card" href="https://atcoder.jp/users/kosakana1224" target="_blank" rel="noopener">
+            <span class="card-k">AtCoder</span>
+            <b>最高レート <span class="green">840</span>（緑）</b>
+            <small>53 コンテストに参加 · 解答は C# と Python</small>
+          </a>
+          <a class="card" href="https://qiita.com/kosakana1224/items/db2916692b42abca3f93" target="_blank" rel="noopener">
+            <span class="card-k">Qiita</span>
+            <b>凡人でも入緑できました!</b>
+            <small>AtCoder 緑到達までの記録</small>
+          </a>
+          <a class="card" href="https://unityroom.com/users/mle3t1ga6ows0qfpxbh7" target="_blank" rel="noopener">
+            <span class="card-k">unityroom</span>
+            <b>12 作品を公開中</b>
+            <small>ブラウザでそのまま遊べます</small>
+          </a>
+          <a class="card" href="https://github.com/kaichan1224" target="_blank" rel="noopener">
+            <span class="card-k">GitHub</span>
+            <b>kaichan1224</b>
+            <small>GameMind ほかソースコード</small>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <footer class="site-footer"><span>© kaichan1224 · Game Programmer</span><a href="#top">ページ上部へ ↑</a></footer>
-  </div>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 kaichan1224 · Kaichan Studio</p>
+      <nav aria-label="フッター">
+        <a href="support/">サポート</a>
+        <a href="https://github.com/kaichan1224" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://qiita.com/kosakana1224" target="_blank" rel="noopener">Qiita</a>
+        <a href="https://atcoder.jp/users/kosakana1224" target="_blank" rel="noopener">AtCoder</a>
+        <a href="#top">ページ上部へ ↑</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('.filters button');
+      var items = document.querySelectorAll('#game-list li');
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () {
+          var f = b.getAttribute('data-f');
+          buttons.forEach(function (x) {
+            x.classList.toggle('on', x === b);
+            x.setAttribute('aria-pressed', String(x === b));
+          });
+          items.forEach(function (li) {
+            li.hidden = !(f === 'all' || li.getAttribute('data-tags').split(' ').indexOf(f) >= 0);
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

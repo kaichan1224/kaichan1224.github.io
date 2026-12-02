@@ -1,6 +1,6 @@
 # Kai’s ポートフォリオ
 
-現役ゲームプログラマ Kai の作品を紹介する静的ポートフォリオです。HTML・CSS・ゲーム画像を分けて管理しています。
+ゲームプログラマ kaichan1224 のポートフォリオです。Unity のゲーム、Kaichan Studio の iOS アプリ、OSS「GameMind」を紹介しています。配色は Kaichan Studio サポートサイト（/support）と共通です。
 
 公開ページ: <https://kaichan1224.github.io/>
 
@@ -22,4 +22,4 @@ styles.css              Layout, colors, and responsive styling
 assets/images/          Game previews
 ```
 
-広告欄は将来用の表示だけです。広告配信・解析スクリプトは有効にしていません。
+アプリのアイコンとファビコンは同じドメインのサポートサイト（`/support/`、別リポジトリ `kaichan1224/support`）から読み込みます。ローカルで確認するときは、そのリポジトリを `support/` として並べて配信してください。広告配信・解析スクリプトは有効にしていません。
